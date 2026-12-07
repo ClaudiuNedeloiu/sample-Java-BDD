@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "math.js POST response",
+  "type": "object",
+  "required": ["result", "error"],
+  "additionalProperties": false,
+  "properties": {
+    "result": {
+      "type": ["array", "string", "null"],
+      "items": { "type": "string" }
+    },
+    "error": {
+      "type": ["string", "null"]
+    }
+  }
+}
