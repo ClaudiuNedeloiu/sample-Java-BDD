@@ -1,4 +1,4 @@
-@ui @google @search
+@ui @google @search @onlyOne
 Feature: Calculations typed directly in the Google search box
   Google opens the calculator by itself when the search is a math expression.
 
